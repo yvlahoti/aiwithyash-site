@@ -1,0 +1,489 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" href="/logos/vulkan.png" as="image"/><link rel="preload" href="/logos/globalscope.png" as="image"/><link rel="preload" href="/logos/pranitya.png" as="image"/><link rel="preload" href="/logos/rcs-cropped.jpg" as="image"/><link rel="preload" href="/logos/chitale.jpg" as="image"/><link rel="preload" href="/logos/elcon.png" as="image"/><link rel="stylesheet" href="/assets/index-Ds97CLNw.css" data-rsc-css-href="/assets/index-Ds97CLNw.css" data-precedence="vite-rsc/importer-resources"/><link rel="modulepreload" href="/assets/layout-segment-context-DmRsDrGU.js" crossorigin=""/><link rel="modulepreload" href="/assets/rolldown-runtime-S-ySWqyJ.js" crossorigin=""/><link rel="modulepreload" href="/assets/index-DM9S5wXX.js" crossorigin=""/><link rel="modulepreload" href="/assets/framework-DjPHiq1u.js" crossorigin=""/><link rel="modulepreload" href="/assets/motion-Dh1npkY-.js" crossorigin=""/><link rel="modulepreload" href="/assets/ask-box-N9o6bfrw.js" crossorigin=""/><title>टीमों के लिए ChatGPT, Claude और Perplexity ट्रेनिंग | AI With Yash</title><meta name="description" content="बिज़नेस टीमों के लिए ChatGPT, Claude और Perplexity की हैंड्स-ऑन ट्रेनिंग: कौन-सा टूल किस काम के लिए, कौन-सा डेटा सुरक्षित है, और जवाब कैसे जाँचें। हिंदी, English या मराठी में।"/><meta name="author" content="Yash Lahoti"/><link rel="author" href="https://in.linkedin.com/in/yvlahoti"/><meta property="og:title" content="टीमों के लिए ChatGPT, Claude और Perplexity ट्रेनिंग | AI With Yash"/><meta property="og:description" content="बिज़नेस टीमों के लिए ChatGPT, Claude और Perplexity की हैंड्स-ऑन ट्रेनिंग: कौन-सा टूल किस काम के लिए, कौन-सा डेटा सुरक्षित है, और जवाब कैसे जाँचें। हिंदी, English या मराठी में।"/><meta property="og:url" content="https://aiwithyash.com/hi/training/chatgpt-claude"/><meta property="og:site_name" content="AI With Yash"/><meta property="og:type" content="website"/><meta property="og:locale" content="hi_IN"/><meta property="og:image" content="https://aiwithyash.com/og-2026.png"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image:alt" content="AI With Yash: AI workshops and workflow consulting"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:site" content="@YvLahoti"/><meta name="twitter:title" content="टीमों के लिए ChatGPT, Claude और Perplexity ट्रेनिंग | AI With Yash"/><meta name="twitter:description" content="बिज़नेस टीमों के लिए ChatGPT, Claude और Perplexity की हैंड्स-ऑन ट्रेनिंग: कौन-सा टूल किस काम के लिए, कौन-सा डेटा सुरक्षित है, और जवाब कैसे जाँचें। हिंदी, English या मराठी में।"/><meta name="twitter:creator" content="@YvLahoti"/><meta name="twitter:image" content="https://aiwithyash.com/og-2026.png"/><link rel="icon" href="https://aiwithyash.com/favicon.ico"/><link rel="icon" href="https://aiwithyash.com/favicon.png" type="image/png"/><link rel="apple-touch-icon" href="https://aiwithyash.com/icon-192.png"/><link rel="canonical" href="https://aiwithyash.com/hi/training/chatgpt-claude"/><link rel="alternate" hrefLang="en" href="https://aiwithyash.com/training/chatgpt-claude"/><link rel="alternate" hrefLang="hi" href="https://aiwithyash.com/hi/training/chatgpt-claude"/><link rel="alternate" hrefLang="mr" href="https://aiwithyash.com/mr/training/chatgpt-claude"/><link rel="alternate" hrefLang="x-default" href="https://aiwithyash.com/training/chatgpt-claude"/><meta name="theme-color" content="#faf8f4"/><script>self.__VINEXT_RSC_PARAMS__={"slug":"chatgpt-claude","lang":"hi"}</script><script>self.__VINEXT_RSC_NAV__={"pathname":"/hi/training/chatgpt-claude","searchParams":[]}</script><link rel="modulepreload" href="/assets/index-DM9S5wXX.js" />
+<link rel="preload" href="/assets/_vinext_fonts/noto-sans-devanagari-7c5c94511b2a/noto-sans-devanagari-67543568.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/_vinext_fonts/noto-sans-devanagari-7c5c94511b2a/noto-sans-devanagari-81e6cbaa.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/_vinext_fonts/noto-sans-devanagari-7c5c94511b2a/noto-sans-devanagari-7b7402a0.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-91035ed3.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-83788871.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-51f6dcb3.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-4e9745d9.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-320adf24.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-8a39ba5e.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-6c70c77f.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/_vinext_fonts/ibm-plex-mono-249675d2ada6/ibm-plex-mono-e9a17bb8.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/_vinext_fonts/ibm-plex-mono-249675d2ada6/ibm-plex-mono-6e506fe1.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/_vinext_fonts/ibm-plex-mono-249675d2ada6/ibm-plex-mono-fb11e75a.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/_vinext_fonts/ibm-plex-mono-249675d2ada6/ibm-plex-mono-400649cf.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/_vinext_fonts/ibm-plex-mono-249675d2ada6/ibm-plex-mono-95db3d82.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/_vinext_fonts/ibm-plex-mono-249675d2ada6/ibm-plex-mono-171e02a4.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/_vinext_fonts/ibm-plex-mono-249675d2ada6/ibm-plex-mono-810cc1a4.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/_vinext_fonts/ibm-plex-mono-249675d2ada6/ibm-plex-mono-948b5600.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/_vinext_fonts/ibm-plex-mono-249675d2ada6/ibm-plex-mono-19272bbe.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/_vinext_fonts/ibm-plex-mono-249675d2ada6/ibm-plex-mono-e944515e.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/_vinext_fonts/ibm-plex-mono-249675d2ada6/ibm-plex-mono-ed3e8fc8.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/_vinext_fonts/ibm-plex-mono-249675d2ada6/ibm-plex-mono-db14f4c3.woff2" as="font" type="font/woff2" crossorigin />
+<style data-vinext-fonts>/* devanagari */
+@font-face {
+  font-family: 'Noto Sans Devanagari';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/noto-sans-devanagari-7c5c94511b2a/noto-sans-devanagari-67543568.woff2) format('woff2');
+  unicode-range: U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Noto Sans Devanagari';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/noto-sans-devanagari-7c5c94511b2a/noto-sans-devanagari-81e6cbaa.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Noto Sans Devanagari';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/noto-sans-devanagari-7c5c94511b2a/noto-sans-devanagari-7b7402a0.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* devanagari */
+@font-face {
+  font-family: 'Noto Sans Devanagari';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/noto-sans-devanagari-7c5c94511b2a/noto-sans-devanagari-67543568.woff2) format('woff2');
+  unicode-range: U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Noto Sans Devanagari';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/noto-sans-devanagari-7c5c94511b2a/noto-sans-devanagari-81e6cbaa.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Noto Sans Devanagari';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/noto-sans-devanagari-7c5c94511b2a/noto-sans-devanagari-7b7402a0.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* devanagari */
+@font-face {
+  font-family: 'Noto Sans Devanagari';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/noto-sans-devanagari-7c5c94511b2a/noto-sans-devanagari-67543568.woff2) format('woff2');
+  unicode-range: U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Noto Sans Devanagari';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/noto-sans-devanagari-7c5c94511b2a/noto-sans-devanagari-81e6cbaa.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Noto Sans Devanagari';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/noto-sans-devanagari-7c5c94511b2a/noto-sans-devanagari-7b7402a0.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+.__font_noto_sans_devanagari_07d3h7q { font-family: 'Noto Sans Devanagari', sans-serif; }
+
+.__variable_noto_sans_devanagari_07d3h7q { --font-deva: 'Noto Sans Devanagari', sans-serif; }
+
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-91035ed3.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-83788871.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-51f6dcb3.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-4e9745d9.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-320adf24.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-8a39ba5e.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-6c70c77f.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-91035ed3.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-83788871.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-51f6dcb3.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-4e9745d9.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-320adf24.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-8a39ba5e.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-6c70c77f.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-91035ed3.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-83788871.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-51f6dcb3.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-4e9745d9.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-320adf24.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-8a39ba5e.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-6c70c77f.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-91035ed3.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-83788871.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-51f6dcb3.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-4e9745d9.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-320adf24.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-8a39ba5e.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/inter-tight-a36873ab4c56/inter-tight-6c70c77f.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+.__font_inter_tight_1k7sdt6 { font-family: 'Inter Tight', sans-serif; }
+
+.__variable_inter_tight_1k7sdt6 { --font-sans: 'Inter Tight', sans-serif; }
+
+/* cyrillic-ext */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/ibm-plex-mono-249675d2ada6/ibm-plex-mono-e9a17bb8.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/ibm-plex-mono-249675d2ada6/ibm-plex-mono-6e506fe1.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* symbols2 */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/ibm-plex-mono-249675d2ada6/ibm-plex-mono-fb11e75a.woff2) format('woff2');
+  unicode-range: U+2000-2001, U+2004-2008, U+200A, U+23B8-23BD, U+2500-259F;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/ibm-plex-mono-249675d2ada6/ibm-plex-mono-400649cf.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/ibm-plex-mono-249675d2ada6/ibm-plex-mono-95db3d82.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/ibm-plex-mono-249675d2ada6/ibm-plex-mono-171e02a4.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/ibm-plex-mono-249675d2ada6/ibm-plex-mono-810cc1a4.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/ibm-plex-mono-249675d2ada6/ibm-plex-mono-948b5600.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* symbols2 */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/ibm-plex-mono-249675d2ada6/ibm-plex-mono-19272bbe.woff2) format('woff2');
+  unicode-range: U+2000-2001, U+2004-2008, U+200A, U+23B8-23BD, U+2500-259F;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/ibm-plex-mono-249675d2ada6/ibm-plex-mono-e944515e.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/ibm-plex-mono-249675d2ada6/ibm-plex-mono-ed3e8fc8.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/assets/_vinext_fonts/ibm-plex-mono-249675d2ada6/ibm-plex-mono-db14f4c3.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+.__font_ibm_plex_mono_0lpob1u { font-family: 'IBM Plex Mono', sans-serif; }
+
+.__variable_ibm_plex_mono_0lpob1u { --font-mono: 'IBM Plex Mono', sans-serif; }
+</style>
+</head><body class="__variable_inter_tight_1k7sdt6 __variable_ibm_plex_mono_0lpob1u"><div lang="hi" class="deva __variable_noto_sans_devanagari_07d3h7q"><a class="skip" href="#main">मुख्य सामग्री पर जाएँ</a><svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><filter id="paint" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" result="n"></feTurbulence><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .22 0" result="grain"></feColorMatrix><feTurbulence type="fractalNoise" baseFrequency="0.012 0.03" numOctaves="3" seed="11" result="w"></feTurbulence><feDisplacementMap in="SourceGraphic" in2="w" scale="18" result="d"></feDisplacementMap><feComposite in="grain" in2="d" operator="in" result="g2"></feComposite><feMerge><feMergeNode in="d"></feMergeNode><feMergeNode in="g2"></feMergeNode></feMerge></filter><radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff6dc"></stop><stop offset=".6" stop-color="#ffcf6e"></stop><stop offset="1" stop-color="#ffcf6e" stop-opacity="0"></stop></radialGradient><symbol id="ghats" viewBox="0 530 1600 470" preserveAspectRatio="none"><circle cx="360" cy="700" r="150" fill="url(#sun)"></circle><g filter="url(#paint)" transform="translate(-80 0) scale(1.1 1)"><path d="M0 660 L160 610 L300 635 L440 560 L560 595 L700 545 L820 595 L980 560 L1120 610 L1260 550 L1420 595 L1600 560 V1000 H0Z" fill="#c9b8e0"></path><path d="M0 720 C220 680 380 710 560 690 S900 650 1080 695 1400 670 1600 700 V1000 H0Z" fill="#7db7a5"></path><path d="M0 775 C180 745 320 765 500 755 S800 720 980 765 1280 750 1600 745 V1000 H0Z" fill="#f2b632"></path><path d="M0 820 C220 790 420 845 660 815 S1020 775 1220 820 1480 805 1600 820 V1000 H0Z" fill="#2c7a5f"></path><path d="M0 870 C260 855 420 895 640 880 S1000 850 1200 890 1480 875 1600 880 V1000 H0Z" fill="#e0703f"></path><path d="M0 925 C300 900 560 950 820 925 S1320 910 1600 935 V1000 H0Z" fill="#1d4f40"></path></g><rect y="975" width="1600" height="25" fill="#1d4f40"></rect></symbol></defs></svg><div class="wrap"><header class="site-header"><a class="brand" href="/hi" lang="en">AI With Yash</a><nav class="nav" aria-label="Primary"><a href="/hi/workshop">वर्कशॉप</a><a href="/hi/work">काम</a><a href="/hi/results">नतीजे</a><a href="/insights/">लेख (English)</a><a href="#contact">संपर्क</a></nav><div class="header-actions"><details class="lang-menu"><summary aria-label="भाषा"><span aria-hidden="true">🌐</span> <span lang="hi">हिंदी</span></summary><ul><li><a href="/training/chatgpt-claude" lang="en" hrefLang="en">English</a></li><li><a href="/hi/training/chatgpt-claude" lang="hi" hrefLang="hi" aria-current="true">हिंदी</a></li><li><a href="/mr/training/chatgpt-claude" lang="mr" hrefLang="mr">मराठी</a></li></ul></details><a class="btn" href="https://calendly.com/ai-yvlahoti/30min" target="_blank" rel="noreferrer">कॉल बुक करें<!-- --> <span aria-hidden="true">→</span></a><details class="menu"><summary>मेन्यू</summary><nav aria-label="Primary, mobile"><a href="/hi">होम</a><a href="/hi/workshop">वर्कशॉप</a><a href="/hi/work">काम</a><a href="/hi/results">नतीजे</a><a href="/insights/">लेख (English)</a><a href="#contact">संपर्क</a></nav></details></div></header></div><main id="main"><div class="wrap"><section class="panel page-hero" aria-labelledby="page-title"><svg class="art" aria-hidden="true" focusable="false"><use href="#ghats" width="100%" height="100%"></use></svg><span class="tag">AI ट्रेनिंग</span><h1 id="page-title">ChatGPT, Claude और Perplexity, काम में सही तरीके से।</h1><div class="lead"><p>कौन-सा टूल कब इस्तेमाल करें, उसे अपना संदर्भ कैसे दें, और जो जवाब आए उसे कैसे जाँचें।</p></div></section></div><section class="wrap section" aria-labelledby="cover-title"><div class="head"><span class="label">हम क्या सीखते हैं</span><h2 id="cover-title">आपकी टीम के अपने काम पर आधारित</h2><p><strong>यह किसके लिए है<!-- -->:</strong> <!-- -->वे टीमें जो ChatGPT या Claude अपने-अपने तरीके से आज़मा रही हैं, बिना साझा नियमों के, और नतीजे कभी अच्छे कभी नहीं।</p></div><ul class="list"><li data-reveal="true">कौन-सा टूल किस काम के लिए: ChatGPT, Claude और Perplexity की तुलना।</li><li data-reveal="true">टूल को अपना संदर्भ देना: डॉक्यूमेंट, उदाहरण और जो फ़ॉर्मैट आपको चाहिए।</li><li data-reveal="true">कौन-सा डेटा इस्तेमाल करना सुरक्षित है, इसके लिए Green, Amber और Red नियम।</li><li data-reveal="true">दोबारा इस्तेमाल होने वाले निर्देश, जैसे Projects, custom GPTs और Claude Skills, ताकि अच्छा प्रॉम्प्ट एक बार लिखा जाए।</li><li data-reveal="true">ऐसी रिसर्च जिसके स्रोत आप जाँच सकें।</li></ul></section><section class="wrap section section-tight" aria-labelledby="proof-title"><div class="head"><span class="label">यह अनुभव कहाँ से है</span><h2 id="proof-title">हाल का काम</h2></div><ul class="list"><li data-reveal="true">Pranitya Wealth Advisors, अक्टूबर 2026: टीम के अपने काम पर Claude, ChatGPT और Perplexity की तुलना। रेटिंग 4.75/5।</li><li data-reveal="true">मैं ये टूल रोज़ इस्तेमाल करता हूँ, यह वेबसाइट बनाने और चलाने में भी।</li></ul><a class="more" href="/hi/results">सारे नतीजे देखें →</a></section><section class="wrap section section-tight" aria-labelledby="facts-title"><div class="head"><span class="label">सवाल</span><h2 id="facts-title">ज़रूरी बातें</h2></div><div class="accordion"><details><summary>फ़्री या पेड अकाउंट?</summary><p>शुरुआत फ़्री प्लान से हो सकती है। ज़्यादा इस्तेमाल और कंपनी के नियंत्रण के लिए पेड प्लान मदद करते हैं, और हम देखते हैं कि वे कब फ़ायदेमंद हैं।</p></details><details><summary>क्या हमारी कंपनी का डेटा सुरक्षित है?</summary><p>हर सेशन में बताया जाता है कि क्या कभी पेस्ट नहीं करना है, और कौन-सी सेटिंग्स कंपनी का डेटा निजी रखती हैं। आपकी कंपनी के नियम सबसे पहले।</p></details><details><summary>फ़ॉर्मैट</summary><p>तीन घंटे की हैंड्स-ऑन वर्कशॉप। लगभग 30 लोग सबसे अच्छा रहता है। चार हफ़्ते का फ़ॉलो-अप सपोर्ट शामिल है।</p></details><details><summary>भाषाएँ</summary><p>हिंदी, English या मराठी, जो आपकी टीम को सहज लगे।</p></details><details><summary>जगह</summary><p>आपके ऑफ़िस में, भारत में या विदेश में, या ऑनलाइन। पुणे के बाहर यात्रा और ठहरने का खर्च क्लाइंट उठाते हैं।</p></details><details><summary>खर्च</summary><p>कोटेशन के अनुसार: फ़ॉर्मैट, ग्रुप साइज़ और वर्कफ़्लो के काम पर निर्भर। बताइए आपको क्या चाहिए।</p></details></div><a class="more" href="/hi/workshop">हर वर्कशॉप कैसे चलती है →</a></section><section class="wrap section section-tight" aria-labelledby="other-title"><div class="head"><span class="label">दूसरी ट्रेनिंग</span><h2 id="other-title">दूसरे विषय</h2></div><ul class="service-links"><li><a href="/hi/training/copilot">Microsoft Copilot ट्रेनिंग</a></li><li><a href="/hi/training/finance">फ़ाइनेंस और M&amp;A टीमों के लिए AI</a></li><li><a href="/hi/training/manufacturing">मैन्युफ़ैक्चरिंग कंपनियों के लिए AI</a></li><li><a href="/hi/training/leadership">लीडरशिप टीमों के लिए AI</a></li></ul></section><div class="wrap"><p class="label logos-label">जिन टीमों के साथ मैंने काम किया है</p><ul class="logos"><li><img src="/logos/vulkan.png" alt="VULKAN Technologies" width="444" height="88"/></li><li><img src="/logos/globalscope.png" alt="Globalscope Partners" width="843" height="184"/></li><li><img class="tall" src="/logos/pranitya.png" alt="Pranitya Wealth Advisors" width="202" height="170"/></li><li><img src="/logos/rcs-cropped.jpg" alt="RCS Advisors" width="220" height="62"/></li><li><img class="tall" src="/logos/chitale.jpg" alt="Chitale Group" width="484" height="238"/></li><li><img class="tall" src="/logos/elcon.png" alt="ELCON Cable Trays" width="201" height="94"/></li></ul></div><div style="height:clamp(3.5rem, 7vw, 5.5rem)"></div><section class="wrap section section-tight" id="contact" aria-labelledby="contact-title"><div class="panel contact"><svg class="art" aria-hidden="true" focusable="false"><use href="#ghats" width="100%" height="100%"></use></svg><h2 id="contact-title">अपनी टीम के बारे में बताइए।</h2><p class="lead">कौन शामिल होगा और वे क्या काम करते हैं। एक लाइन काफ़ी है।</p><form class="ask"><label class="sr-only" for="contact-problem">आपकी टीम का कौन-सा काम ज़्यादा समय लेता है?</label><textarea id="contact-problem" name="problem" rows="2" placeholder="आपकी टीम का काम कहाँ धीमा हो रहा है?" required=""></textarea><div class="ask-fields"><input type="checkbox" class="botcheck" tabindex="-1" autoComplete="off" aria-hidden="true" name="botcheck"/><label>आपका ईमेल (जवाब यहीं आएगा)<input type="email" autoComplete="email" required="" name="email"/></label><label class="ask-optional" hidden="">नाम (ज़रूरी नहीं)<input autoComplete="name" name="name"/></label><label class="ask-optional" hidden="">कंपनी (ज़रूरी नहीं)<input autoComplete="organization" name="company"/></label><label class="ask-optional" hidden="">आपको मेरे बारे में कैसे पता चला? (ज़रूरी नहीं)<select name="source"><option value="" selected="">एक चुनें</option><option value="Google or another search engine">Google या कोई और सर्च इंजन</option><option value="ChatGPT or another AI assistant">ChatGPT या कोई और AI असिस्टेंट</option><option value="A colleague or friend">किसी सहकर्मी या दोस्त से</option><option value="A talk or event">किसी टॉक या इवेंट में</option><option value="An article on this site">इस साइट के किसी लेख से</option><option value="X (Twitter)">X (Twitter)</option><option value="Other">कोई और</option></select></label></div><div class="ask-foot"><div class="chips" role="group" aria-label="उदाहरण"><button type="button" aria-pressed="false">मंथली रिपोर्ट में कई दिन लगते हैं</button><button type="button" aria-pressed="false">क्लाइंट मीटिंग से पहले की रिसर्च</button><button type="button" aria-pressed="false">Excel और PowerPoint में बहुत समय जाता है</button></div><button class="btn" type="submit">भेजें<!-- --> <span aria-hidden="true">→</span></button></div></form><p class="alt">या<!-- --> <a href="https://calendly.com/ai-yvlahoti/30min" target="_blank" rel="noreferrer">मुफ़्त 30 मिनट की कॉल बुक करें</a> ·<!-- --> <a href="mailto:yash@aiwithyash.com">yash@aiwithyash.com</a></p></div></section><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","name":"ChatGPT और Claude ट्रेनिंग","description":"बिज़नेस टीमों के लिए ChatGPT, Claude और Perplexity की हैंड्स-ऑन ट्रेनिंग: कौन-सा टूल किस काम के लिए, कौन-सा डेटा सुरक्षित है, और जवाब कैसे जाँचें। हिंदी, English या मराठी में।","url":"https://aiwithyash.com/hi/training/chatgpt-claude","inLanguage":"hi","provider":{"@id":"https://aiwithyash.com/#business"},"areaServed":[{"@type":"Country","name":"India"},"Worldwide"],"availableLanguage":["en","hi","mr"]},{"@type":"FAQPage","inLanguage":"hi","url":"https://aiwithyash.com/hi/training/chatgpt-claude","mainEntity":[{"@type":"Question","name":"फ़्री या पेड अकाउंट?","acceptedAnswer":{"@type":"Answer","text":"शुरुआत फ़्री प्लान से हो सकती है। ज़्यादा इस्तेमाल और कंपनी के नियंत्रण के लिए पेड प्लान मदद करते हैं, और हम देखते हैं कि वे कब फ़ायदेमंद हैं।"}},{"@type":"Question","name":"क्या हमारी कंपनी का डेटा सुरक्षित है?","acceptedAnswer":{"@type":"Answer","text":"हर सेशन में बताया जाता है कि क्या कभी पेस्ट नहीं करना है, और कौन-सी सेटिंग्स कंपनी का डेटा निजी रखती हैं। आपकी कंपनी के नियम सबसे पहले।"}}]}]}</script></main><div class="wrap"><footer class="site-footer"><span>© 2026 यश लाहोटी · पुणे से। कहीं भी आकर, या ऑनलाइन।</span><ul><li><a href="mailto:yash@aiwithyash.com">yash@aiwithyash.com</a></li><li><a href="https://in.linkedin.com/in/yvlahoti" target="_blank" rel="noreferrer">LinkedIn</a></li><li><a href="https://x.com/YvLahoti" target="_blank" rel="noreferrer">X (Twitter)</a></li></ul></footer></div></div><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfessionalService","@id":"https://aiwithyash.com/#business","name":"AI With Yash","url":"https://aiwithyash.com/","description":"Yash Lahoti trains teams to use AI on their own work and builds workflows for the research, reporting and presentations they do on repeat. Based in Pune, in person anywhere or online.","email":"yash@aiwithyash.com","image":"https://aiwithyash.com/og-2026.png","logo":"https://aiwithyash.com/icon-192.png","founder":{"@id":"https://aiwithyash.com/#yash"},"address":{"@type":"PostalAddress","addressLocality":"Pune","addressRegion":"Maharashtra","addressCountry":"IN"},"areaServed":[{"@type":"Country","name":"India"},"Worldwide"],"knowsLanguage":["en","hi","mr"],"priceRange":"By quote","sameAs":["https://in.linkedin.com/in/yvlahoti","https://x.com/YvLahoti"],"potentialAction":{"@type":"ReserveAction","name":"Book a free 30-minute intro","target":"https://calendly.com/ai-yvlahoti/30min"},"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI workshops for business teams","url":"https://aiwithyash.com/workshop"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI workflow consulting","url":"https://aiwithyash.com/work"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Microsoft Copilot training","url":"https://aiwithyash.com/training/copilot"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"ChatGPT and Claude training","url":"https://aiwithyash.com/training/chatgpt-claude"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI for finance and M&A teams","url":"https://aiwithyash.com/training/finance"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI for manufacturing companies","url":"https://aiwithyash.com/training/manufacturing"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI for leadership teams","url":"https://aiwithyash.com/training/leadership"}}]},{"@type":"Person","@id":"https://aiwithyash.com/#yash","name":"Yash Lahoti","jobTitle":"AI trainer and workflow consultant","image":"https://aiwithyash.com/yash.jpg","url":"https://aiwithyash.com/","email":"yash@aiwithyash.com","homeLocation":{"@type":"Place","name":"Pune, India"},"knowsLanguage":["en","hi","mr"],"sameAs":["https://in.linkedin.com/in/yvlahoti","https://x.com/YvLahoti"],"worksFor":{"@id":"https://aiwithyash.com/#business"}},{"@type":"WebSite","@id":"https://aiwithyash.com/#website","url":"https://aiwithyash.com/","name":"AI With Yash","inLanguage":"en-GB","publisher":{"@id":"https://aiwithyash.com/#business"}}]}</script><script defer="" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{&quot;token&quot;: &quot;153098baa9cf4b4ba97acc2464b5b3a0&quot;}"></script><script id="_R_">import("/assets/index-DM9S5wXX.js")</script></body></html><script>self.__VINEXT_RSC_CHUNKS__=self.__VINEXT_RSC_CHUNKS__||[];self.__VINEXT_RSC_CHUNKS__.push("2:I[\"8c0f216c4604\",[],\"Children\",1]\n:HL[\"/assets/index-Ds97CLNw.css\",\"style\"]\n")</script><script>self.__VINEXT_RSC_CHUNKS__=self.__VINEXT_RSC_CHUNKS__||[];self.__VINEXT_RSC_CHUNKS__.push("3:Ta13,{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"ProfessionalService\",\"@id\":\"https://aiwithyash.com/#business\",\"name\":\"AI With Yash\",\"url\":\"https://aiwithyash.com/\",\"description\":\"Yash Lahoti trains teams to use AI on their own work and builds workflows for the research, reporting and presentations they do on repeat. Based in Pune, in person anywhere or online.\",\"email\":\"yash@aiwithyash.com\",\"image\":\"https://aiwithyash.com/og-2026.png\",\"logo\":\"https://aiwithyash.com/icon-192.png\",\"founder\":{\"@id\":\"https://aiwithyash.com/#yash\"},\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"Pune\",\"addressRegion\":\"Maharashtra\",\"addressCountry\":\"IN\"},\"areaServed\":[{\"@type\":\"Country\",\"name\":\"India\"},\"Worldwide\"],\"knowsLanguage\":[\"en\",\"hi\",\"mr\"],\"priceRange\":\"By quote\",\"sameAs\":[\"https://in.linkedin.com/in/yvlahoti\",\"https://x.com/YvLahoti\"],\"potentialAction\":{\"@type\":\"ReserveAction\",\"name\":\"Book a free 30-minute intro\",\"target\":\"https://calendly.com/ai-yvlahoti/30min\"},\"makesOffer\":[{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"AI workshops for business teams\",\"url\":\"https://aiwithyash.com/workshop\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"AI workflow consulting\",\"url\":\"https://aiwithyash.com/work\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Microsoft Copilot training\",\"url\":\"https://aiwithyash.com/training/copilot\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"ChatGPT and Claude training\",\"url\":\"https://aiwithyash.com/training/chatgpt-claude\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"AI for finance and M\u0026A teams\",\"url\":\"https://aiwithyash.com/training/finance\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"AI for manufacturing companies\",\"url\":\"https://aiwithyash.com/training/manufacturing\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"AI for leadership teams\",\"url\":\"https://aiwithyash.com/training/leadership\"}}]},{\"@type\":\"Person\",\"@id\":\"https://aiwithyash.com/#yash\",\"name\":\"Yash Lahoti\",\"jobTitle\":\"AI trainer and workflow consultant\",\"image\":\"https://aiwithyash.com/yash.jpg\",\"url\":\"https://aiwithyash.com/\",\"email\":\"yash@aiwithyash.com\",\"homeLocation\":{\"@type\":\"Place\",\"name\":\"Pune, India\"},\"knowsLanguage\":[\"en\",\"hi\",\"mr\"],\"sameAs\":[\"https://in.linkedin.com/in/yvlahoti\",\"https://x.com/YvLahoti\"],\"worksFor\":{\"@id\":\"https://aiwithyash.com/#business\"}},{\"@type\":\"WebSite\",\"@id\":\"https://aiwithyash.com/#website\",\"url\":\"https://aiwithyash.com/\",\"name\":\"AI With Yash\",\"inLanguage\":\"en-GB\",\"publisher\":{\"@id\":\"https://aiwithyash.com/#business\"}}]}0:{\"__route\":\"route:/hi/training/chatgpt-claude\",\"__interceptionContext\":null,\"__layoutIds\":[\"layout:/\"],\"__rootLayout\":\"/\",\"page:/hi/training/chatgpt-claude\":\"$L1\",\"layout:/\":[[[[\"$\",\"link\",\"css:/assets/index-Ds97CLNw.css\",{\"rel\":\"stylesheet\",\"precedence\":\"vite-rsc/importer-resources\",\"href\":\"/assets/index-Ds97CLNw.css\",\"data-rsc-css-href\":\"/assets/index-Ds97CLNw.css\"}],\"$undefined\"],[\"$\",\"html\",null,{\"lang\":\"en-GB\",\"children\":[\"$\",\"body\",null,{\"className\":\"__variable_inter_tight_1k7sdt6 __variable_ibm_plex_mono_0lpob1u\",\"children\":[[\"$\",\"$L2\",null,{}],[\"$\",\"script\",null,{\"type\":\"application/ld+json\",\"dangerouslySetInnerHTML\":{\"__html\":\"$3\"}}],[\"$\",\"script\",null,{\"defer\":true,\"src\":\"https://static.cloudflareinsights.com/beacon.min.js\",\"data-cf-beacon\":\"{\\\"token\\\": \\\"153098baa9cf4b4ba97acc2464b5b3a0\\\"}\"}]]}]}]],null],\"route:/hi/training/chatgpt-claude\":\"$L4\",\"__layoutFlags\":{\"layout:/\":\"s\"},\"__artifactCompatibility\":{\"schemaVersion\":1,\"graphVersion\":\"app-route-graph:19fwexws6tl7g\",\"deploymentVersion\":\"e3a311b2-fe52-434d-8c67-4935aa95e044\",\"appElementsSchemaVersion\":1,\"rscPayloadSchemaVersion\":1,\"rootBoundaryId\":\"/\",\"renderEpoch\":null}}\n")</script><script>self.__VINEXT_RSC_CHUNKS__=self.__VINEXT_RSC_CHUNKS__||[];self.__VINEXT_RSC_CHUNKS__.push("5:I[\"15c18cfaeeff\",[],\"LayoutSegmentProvider\",1]\n6:I[\"8c0f216c4604\",[],\"Slot\",1]\n7:I[\"593f344dc510\",[],\"RedirectBoundary\",1]\n")</script><script>self.__VINEXT_RSC_CHUNKS__=self.__VINEXT_RSC_CHUNKS__||[];self.__VINEXT_RSC_CHUNKS__.push("4:[[[\"$\",\"meta\",null,{\"charSet\":\"utf-8\"}],[[\"$\",\"title\",\"0\",{\"children\":\"टीमों के लिए ChatGPT, Claude और Perplexity ट्रेनिंग | AI With Yash\"}],[\"$\",\"meta\",\"1\",{\"name\":\"description\",\"content\":\"बिज़नेस टीमों के लिए ChatGPT, Claude और Perplexity की हैंड्स-ऑन ट्रेनिंग: कौन-सा टूल किस काम के लिए, कौन-सा डेटा सुरक्षित है, और जवाब कैसे जाँचें। हिंदी, English या मराठी में।\"}],[\"$\",\"meta\",\"2\",{\"name\":\"author\",\"content\":\"Yash Lahoti\"}],[\"$\",\"link\",\"3\",{\"rel\":\"author\",\"href\":\"https://in.linkedin.com/in/yvlahoti\"}],[\"$\",\"meta\",\"4\",{\"property\":\"og:title\",\"content\":\"टीमों के लिए ChatGPT, Claude और Perplexity ट्रेनिंग | AI With Yash\"}],[\"$\",\"meta\",\"5\",{\"property\":\"og:description\",\"content\":\"बिज़नेस टीमों के लिए ChatGPT, Claude और Perplexity की हैंड्स-ऑन ट्रेनिंग: कौन-सा टूल किस काम के लिए, कौन-सा डेटा सुरक्षित है, और जवाब कैसे जाँचें। हिंदी, English या मराठी में।\"}],[\"$\",\"meta\",\"6\",{\"property\":\"og:url\",\"content\":\"https://aiwithyash.com/hi/training/chatgpt-claude\"}],[\"$\",\"meta\",\"7\",{\"property\":\"og:site_name\",\"content\":\"AI With Yash\"}],[\"$\",\"meta\",\"8\",{\"property\":\"og:type\",\"content\":\"website\"}],[\"$\",\"meta\",\"9\",{\"property\":\"og:locale\",\"content\":\"hi_IN\"}],[\"$\",\"meta\",\"10\",{\"property\":\"og:image\",\"content\":\"https://aiwithyash.com/og-2026.png\"}],[\"$\",\"meta\",\"11\",{\"property\":\"og:image:width\",\"content\":\"1200\"}],[\"$\",\"meta\",\"12\",{\"property\":\"og:image:height\",\"content\":\"630\"}],[\"$\",\"meta\",\"13\",{\"property\":\"og:image:alt\",\"content\":\"AI With Yash: AI workshops and workflow consulting\"}],[\"$\",\"meta\",\"14\",{\"name\":\"twitter:card\",\"content\":\"summary_large_image\"}],[\"$\",\"meta\",\"15\",{\"name\":\"twitter:site\",\"content\":\"@YvLahoti\"}],[\"$\",\"meta\",\"16\",{\"name\":\"twitter:title\",\"content\":\"टीमों के लिए ChatGPT, Claude और Perplexity ट्रेनिंग | AI With Yash\"}],[\"$\",\"meta\",\"17\",{\"name\":\"twitter:description\",\"content\":\"बिज़नेस टीमों के लिए ChatGPT, Claude और Perplexity की हैंड्स-ऑन ट्रेनिंग: कौन-सा टूल किस काम के लिए, कौन-सा डेटा सुरक्षित है, और जवाब कैसे जाँचें। हिंदी, English या मराठी में।\"}],[\"$\",\"meta\",\"18\",{\"name\":\"twitter:creator\",\"content\":\"@YvLahoti\"}],[\"$\",\"meta\",\"19\",{\"name\":\"twitter:image\",\"content\":\"https://aiwithyash.com/og-2026.png\"}],[\"$\",\"link\",\"20\",{\"rel\":\"icon\",\"href\":\"https://aiwithyash.com/favicon.ico\"}],[\"$\",\"link\",\"21\",{\"rel\":\"icon\",\"href\":\"https://aiwithyash.com/favicon.png\",\"type\":\"image/png\"}],[\"$\",\"link\",\"22\",{\"rel\":\"apple-touch-icon\",\"href\":\"https://aiwithyash.com/icon-192.png\"}],[\"$\",\"link\",\"23\",{\"rel\":\"canonical\",\"href\":\"https://aiwithyash.com/hi/training/chatgpt-claude\"}],[\"$\",\"link\",\"24\",{\"rel\":\"alternate\",\"hrefLang\":\"en\",\"href\":\"https://aiwithyash.com/training/chatgpt-claude\"}],[\"$\",\"link\",\"25\",{\"rel\":\"alternate\",\"hrefLang\":\"hi\",\"href\":\"https://aiwithyash.com/hi/training/chatgpt-claude\"}],[\"$\",\"link\",\"26\",{\"rel\":\"alternate\",\"hrefLang\":\"mr\",\"href\":\"https://aiwithyash.com/mr/training/chatgpt-claude\"}],[\"$\",\"link\",\"27\",{\"rel\":\"alternate\",\"hrefLang\":\"x-default\",\"href\":\"https://aiwithyash.com/training/chatgpt-claude\"}]],[[\"$\",\"meta\",\"0\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}],[\"$\",\"meta\",\"1\",{\"name\":\"theme-color\",\"content\":\"#faf8f4\"}]]],[\"$\",\"$L5\",null,{\"segmentMap\":{\"children\":[\"hi\",\"training\",\"chatgpt-claude\"]},\"children\":[\"$\",\"$L6\",null,{\"id\":\"layout:/\",\"parallelSlots\":\"$undefined\",\"children\":[\"$\",\"$L7\",null,{\"children\":[\"$\",\"$L5\",null,{\"segmentMap\":{\"children\":[]},\"children\":[\"$\",\"$L6\",null,{\"id\":\"page:/hi/training/chatgpt-claude\"}]}]}]}]}]]\n")</script><script>self.__VINEXT_RSC_CHUNKS__=self.__VINEXT_RSC_CHUNKS__||[];self.__VINEXT_RSC_CHUNKS__.push("8:I[\"c044eff4be6d\",[],\"Motion\",1]\n")</script><script>self.__VINEXT_RSC_CHUNKS__=self.__VINEXT_RSC_CHUNKS__||[];self.__VINEXT_RSC_CHUNKS__.push("1:[\"$\",\"div\",null,{\"lang\":\"hi\",\"className\":\"deva __variable_noto_sans_devanagari_07d3h7q\",\"children\":[[\"$\",\"a\",null,{\"className\":\"skip\",\"href\":\"#main\",\"children\":\"मुख्य सामग्री पर जाएँ\"}],[\"$\",\"svg\",null,{\"width\":\"0\",\"height\":\"0\",\"style\":{\"position\":\"absolute\"},\"aria-hidden\":\"true\",\"focusable\":\"false\",\"children\":[\"$\",\"defs\",null,{\"children\":[[\"$\",\"filter\",null,{\"id\":\"paint\",\"x\":\"0\",\"y\":\"0\",\"width\":\"100%\",\"height\":\"100%\",\"children\":[[\"$\",\"feTurbulence\",null,{\"type\":\"fractalNoise\",\"baseFrequency\":\"0.9\",\"numOctaves\":2,\"seed\":7,\"result\":\"n\"}],[\"$\",\"feColorMatrix\",null,{\"in\":\"n\",\"type\":\"matrix\",\"values\":\"0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .22 0\",\"result\":\"grain\"}],[\"$\",\"feTurbulence\",null,{\"type\":\"fractalNoise\",\"baseFrequency\":\"0.012 0.03\",\"numOctaves\":3,\"seed\":11,\"result\":\"w\"}],[\"$\",\"feDisplacementMap\",null,{\"in\":\"SourceGraphic\",\"in2\":\"w\",\"scale\":18,\"result\":\"d\"}],[\"$\",\"feComposite\",null,{\"in\":\"grain\",\"in2\":\"d\",\"operator\":\"in\",\"result\":\"g2\"}],[\"$\",\"feMerge\",null,{\"children\":[[\"$\",\"feMergeNode\",null,{\"in\":\"d\"}],[\"$\",\"feMergeNode\",null,{\"in\":\"g2\"}]]}]]}],[\"$\",\"radialGradient\",null,{\"id\":\"sun\",\"cx\":\".5\",\"cy\":\".5\",\"r\":\".5\",\"children\":[[\"$\",\"stop\",null,{\"offset\":\"0\",\"stopColor\":\"#fff6dc\"}],[\"$\",\"stop\",null,{\"offset\":\".6\",\"stopColor\":\"#ffcf6e\"}],[\"$\",\"stop\",null,{\"offset\":\"1\",\"stopColor\":\"#ffcf6e\",\"stopOpacity\":\"0\"}]]}],[\"$\",\"symbol\",null,{\"id\":\"ghats\",\"viewBox\":\"0 530 1600 470\",\"preserveAspectRatio\":\"none\",\"children\":[[\"$\",\"circle\",null,{\"cx\":\"360\",\"cy\":\"700\",\"r\":\"150\",\"fill\":\"url(#sun)\"}],[\"$\",\"g\",null,{\"filter\":\"url(#paint)\",\"transform\":\"translate(-80 0) scale(1.1 1)\",\"children\":[[\"$\",\"path\",null,{\"d\":\"M0 660 L160 610 L300 635 L440 560 L560 595 L700 545 L820 595 L980 560 L1120 610 L1260 550 L1420 595 L1600 560 V1000 H0Z\",\"fill\":\"#c9b8e0\"}],[\"$\",\"path\",null,{\"d\":\"M0 720 C220 680 380 710 560 690 S900 650 1080 695 1400 670 1600 700 V1000 H0Z\",\"fill\":\"#7db7a5\"}],[\"$\",\"path\",null,{\"d\":\"M0 775 C180 745 320 765 500 755 S800 720 980 765 1280 750 1600 745 V1000 H0Z\",\"fill\":\"#f2b632\"}],[\"$\",\"path\",null,{\"d\":\"M0 820 C220 790 420 845 660 815 S1020 775 1220 820 1480 805 1600 820 V1000 H0Z\",\"fill\":\"#2c7a5f\"}],[\"$\",\"path\",null,{\"d\":\"M0 870 C260 855 420 895 640 880 S1000 850 1200 890 1480 875 1600 880 V1000 H0Z\",\"fill\":\"#e0703f\"}],[\"$\",\"path\",null,{\"d\":\"M0 925 C300 900 560 950 820 925 S1320 910 1600 935 V1000 H0Z\",\"fill\":\"#1d4f40\"}]]}],[\"$\",\"rect\",null,{\"y\":\"975\",\"width\":\"1600\",\"height\":\"25\",\"fill\":\"#1d4f40\"}]]}]]}]}],[\"$\",\"div\",null,{\"className\":\"wrap\",\"children\":[\"$\",\"header\",null,{\"className\":\"site-header\",\"children\":[[\"$\",\"a\",null,{\"className\":\"brand\",\"href\":\"/hi\",\"lang\":\"en\",\"children\":\"AI With Yash\"}],[\"$\",\"nav\",null,{\"className\":\"nav\",\"aria-label\":\"Primary\",\"children\":[[\"$\",\"a\",\"/workshop\",{\"href\":\"/hi/workshop\",\"aria-current\":\"$undefined\",\"children\":\"वर्कशॉप\"}],[\"$\",\"a\",\"/work\",{\"href\":\"/hi/work\",\"aria-current\":\"$undefined\",\"children\":\"काम\"}],[\"$\",\"a\",\"/results\",{\"href\":\"/hi/results\",\"aria-current\":\"$undefined\",\"children\":\"नतीजे\"}],[\"$\",\"a\",\"/insights/\",{\"href\":\"/insights/\",\"aria-current\":\"$undefined\",\"children\":\"लेख (English)\"}],[\"$\",\"a\",\"#contact\",{\"href\":\"#contact\",\"aria-current\":\"$undefined\",\"children\":\"संपर्क\"}]]}],[\"$\",\"div\",null,{\"className\":\"header-actions\",\"children\":[[\"$\",\"details\",null,{\"className\":\"lang-menu\",\"children\":[[\"$\",\"summary\",null,{\"aria-label\":\"भाषा\",\"children\":[[\"$\",\"span\",null,{\"aria-hidden\":\"true\",\"children\":\"🌐\"}],\" \",[\"$\",\"span\",null,{\"lang\":\"hi\",\"children\":\"हिंदी\"}]]}],[\"$\",\"ul\",null,{\"children\":[[\"$\",\"li\",\"en\",{\"children\":[\"$\",\"a\",null,{\"href\":\"/training/chatgpt-claude\",\"lang\":\"en\",\"hrefLang\":\"en\",\"aria-current\":\"$undefined\",\"children\":\"English\"}]}],[\"$\",\"li\",\"hi\",{\"children\":[\"$\",\"a\",null,{\"href\":\"/hi/training/chatgpt-claude\",\"lang\":\"hi\",\"hrefLang\":\"hi\",\"aria-current\":\"true\",\"children\":\"हिंदी\"}]}],[\"$\",\"li\",\"mr\",{\"children\":[\"$\",\"a\",null,{\"href\":\"/mr/training/chatgpt-claude\",\"lang\":\"mr\",\"hrefLang\":\"mr\",\"aria-current\":\"$undefined\",\"children\":\"मराठी\"}]}]]}]]}],[\"$\",\"a\",null,{\"className\":\"btn\",\"href\":\"https://calendly.com/ai-yvlahoti/30min\",\"target\":\"_blank\",\"rel\":\"noreferrer\",\"children\":[\"कॉल बुक करें\",\" \",[\"$\",\"span\",null,{\"aria-hidden\":\"true\",\"children\":\"→\"}]]}],[\"$\",\"details\",null,{\"className\":\"menu\",\"children\":[[\"$\",\"summary\",null,{\"children\":\"मेन्यू\"}],[\"$\",\"nav\",null,{\"aria-label\":\"Primary, mobile\",\"children\":[[\"$\",\"a\",null,{\"href\":\"/hi\",\"children\":\"होम\"}],[[\"$\",\"a\",\"/workshop\",{\"href\":\"/hi/workshop\",\"children\":\"वर्कशॉप\"}],[\"$\",\"a\",\"/work\",{\"href\":\"/hi/work\",\"children\":\"काम\"}],[\"$\",\"a\",\"/results\",{\"href\":\"/hi/results\",\"children\":\"नतीजे\"}],[\"$\",\"a\",\"/insights/\",{\"href\":\"/insights/\",\"children\":\"लेख (English)\"}],[\"$\",\"a\",\"#contact\",{\"href\":\"#contact\",\"children\":\"संपर्क\"}]]]}]]}]]}]]}]}],[\"$\",\"main\",null,{\"id\":\"main\",\"children\":[[\"$\",\"$L8\",null,{}],[\"$\",\"div\",null,{\"className\":\"wrap\",\"children\":[\"$\",\"section\",null,{\"className\":\"panel page-hero\",\"aria-labelledby\":\"page-title\",\"children\":[[\"$\",\"svg\",null,{\"className\":\"art\",\"aria-hidden\":\"true\",\"focusable\":\"false\",\"children\":\"$L9\"}],\"$La\",\"$Lb\",\"$Lc\"]}]}],\"$Ld\",\"$Le\",\"$Lf\",\"$L10\",\"$L11\",\"$L12\",\"$L13\",\"$L14\"]}],\"$L15\"]}]\n")</script><script>self.__VINEXT_RSC_CHUNKS__=self.__VINEXT_RSC_CHUNKS__||[];self.__VINEXT_RSC_CHUNKS__.push("16:I[\"6faa5838f9df\",[],\"AskBox\",1]\n:HL[\"/logos/vulkan.png\",\"image\"]\n:HL[\"/logos/globalscope.png\",\"image\"]\n:HL[\"/logos/pranitya.png\",\"image\"]\n:HL[\"/logos/rcs-cropped.jpg\",\"image\"]\n:HL[\"/logos/chitale.jpg\",\"image\"]\n:HL[\"/logos/elcon.png\",\"image\"]\n9:[\"$\",\"use\",null,{\"href\":\"#ghats\",\"width\":\"100%\",\"height\":\"100%\"}]\na:[\"$\",\"span\",null,{\"className\":\"tag\",\"children\":\"AI ट्रेनिंग\"}]\nb:[\"$\",\"h1\",null,{\"id\":\"page-title\",\"children\":\"ChatGPT, Claude और Perplexity, काम में सही तरीके से।\"}]\nc:[\"$\",\"div\",null,{\"className\":\"lead\",\"children\":[\"$\",\"p\",null,{\"children\":\"कौन-सा टूल कब इस्तेमाल करें, उसे अपना संदर्भ कैसे दें, और जो जवाब आए उसे कैसे जाँचें।\"}]}]\n")</script><script>self.__VINEXT_RSC_CHUNKS__=self.__VINEXT_RSC_CHUNKS__||[];self.__VINEXT_RSC_CHUNKS__.push("d:[\"$\",\"section\",null,{\"className\":\"wrap section\",\"aria-labelledby\":\"cover-title\",\"children\":[[\"$\",\"div\",null,{\"className\":\"head\",\"children\":[[\"$\",\"span\",null,{\"className\":\"label\",\"children\":\"हम क्या सीखते हैं\"}],[\"$\",\"h2\",null,{\"id\":\"cover-title\",\"children\":\"आपकी टीम के अपने काम पर आधारित\"}],[\"$\",\"p\",null,{\"children\":[[\"$\",\"strong\",null,{\"children\":[\"यह किसके लिए है\",\":\"]}],\" \",\"वे टीमें जो ChatGPT या Claude अपने-अपने तरीके से आज़मा रही हैं, बिना साझा नियमों के, और नतीजे कभी अच्छे कभी नहीं।\"]}]]}],[\"$\",\"ul\",null,{\"className\":\"list\",\"children\":[[\"$\",\"li\",\"कौन-सा टूल किस काम के लिए: ChatGPT, Claude और Perplexity की तुलना।\",{\"data-reveal\":true,\"children\":\"कौन-सा टूल किस काम के लिए: ChatGPT, Claude और Perplexity की तुलना।\"}],[\"$\",\"li\",\"टूल को अपना संदर्भ देना: डॉक्यूमेंट, उदाहरण और जो फ़ॉर्मैट आपको चाहिए।\",{\"data-reveal\":true,\"children\":\"टूल को अपना संदर्भ देना: डॉक्यूमेंट, उदाहरण और जो फ़ॉर्मैट आपको चाहिए।\"}],[\"$\",\"li\",\"कौन-सा डेटा इस्तेमाल करना सुरक्षित है, इसके लिए Green, Amber और Red नियम।\",{\"data-reveal\":true,\"children\":\"कौन-सा डेटा इस्तेमाल करना सुरक्षित है, इसके लिए Green, Amber और Red नियम।\"}],[\"$\",\"li\",\"दोबारा इस्तेमाल होने वाले निर्देश, जैसे Projects, custom GPTs और Claude Skills, ताकि अच्छा प्रॉम्प्ट एक बार लिखा जाए।\",{\"data-reveal\":true,\"children\":\"दोबारा इस्तेमाल होने वाले निर्देश, जैसे Projects, custom GPTs और Claude Skills, ताकि अच्छा प्रॉम्प्ट एक बार लिखा जाए।\"}],[\"$\",\"li\",\"ऐसी रिसर्च जिसके स्रोत आप जाँच सकें।\",{\"data-reveal\":true,\"children\":\"ऐसी रिसर्च जिसके स्रोत आप जाँच सकें।\"}]]}]]}]\n")</script><script>self.__VINEXT_RSC_CHUNKS__=self.__VINEXT_RSC_CHUNKS__||[];self.__VINEXT_RSC_CHUNKS__.push("e:[\"$\",\"section\",null,{\"className\":\"wrap section section-tight\",\"aria-labelledby\":\"proof-title\",\"children\":[[\"$\",\"div\",null,{\"className\":\"head\",\"children\":[[\"$\",\"span\",null,{\"className\":\"label\",\"children\":\"यह अनुभव कहाँ से है\"}],[\"$\",\"h2\",null,{\"id\":\"proof-title\",\"children\":\"हाल का काम\"}],\"$undefined\"]}],[\"$\",\"ul\",null,{\"className\":\"list\",\"children\":[[\"$\",\"li\",\"Pranitya Wealth Advisors, अक्टूबर 2026: टीम के अपने काम पर Claude, ChatGPT और Perplexity की तुलना। रेटिंग 4.75/5।\",{\"data-reveal\":true,\"children\":\"Pranitya Wealth Advisors, अक्टूबर 2026: टीम के अपने काम पर Claude, ChatGPT और Perplexity की तुलना। रेटिंग 4.75/5।\"}],[\"$\",\"li\",\"मैं ये टूल रोज़ इस्तेमाल करता हूँ, यह वेबसाइट बनाने और चलाने में भी।\",{\"data-reveal\":true,\"children\":\"मैं ये टूल रोज़ इस्तेमाल करता हूँ, यह वेबसाइट बनाने और चलाने में भी।\"}]]}],[\"$\",\"a\",null,{\"className\":\"more\",\"href\":\"/hi/results\",\"children\":\"सारे नतीजे देखें →\"}]]}]\n")</script><script>self.__VINEXT_RSC_CHUNKS__=self.__VINEXT_RSC_CHUNKS__||[];self.__VINEXT_RSC_CHUNKS__.push("f:[\"$\",\"section\",null,{\"className\":\"wrap section section-tight\",\"aria-labelledby\":\"facts-title\",\"children\":[[\"$\",\"div\",null,{\"className\":\"head\",\"children\":[[\"$\",\"span\",null,{\"className\":\"label\",\"children\":\"सवाल\"}],[\"$\",\"h2\",null,{\"id\":\"facts-title\",\"children\":\"ज़रूरी बातें\"}],\"$undefined\"]}],[\"$\",\"div\",null,{\"className\":\"accordion\",\"children\":[[[\"$\",\"details\",\"फ़्री या पेड अकाउंट?\",{\"children\":[[\"$\",\"summary\",null,{\"children\":\"फ़्री या पेड अकाउंट?\"}],[\"$\",\"p\",null,{\"children\":\"शुरुआत फ़्री प्लान से हो सकती है। ज़्यादा इस्तेमाल और कंपनी के नियंत्रण के लिए पेड प्लान मदद करते हैं, और हम देखते हैं कि वे कब फ़ायदेमंद हैं।\"}]]}],[\"$\",\"details\",\"क्या हमारी कंपनी का डेटा सुरक्षित है?\",{\"children\":[[\"$\",\"summary\",null,{\"children\":\"क्या हमारी कंपनी का डेटा सुरक्षित है?\"}],[\"$\",\"p\",null,{\"children\":\"हर सेशन में बताया जाता है कि क्या कभी पेस्ट नहीं करना है, और कौन-सी सेटिंग्स कंपनी का डेटा निजी रखती हैं। आपकी कंपनी के नियम सबसे पहले।\"}]]}]],[[\"$\",\"details\",\"Format and group size\",{\"children\":[[\"$\",\"summary\",null,{\"children\":\"फ़ॉर्मैट\"}],[\"$\",\"p\",null,{\"children\":\"तीन घंटे की हैंड्स-ऑन वर्कशॉप। लगभग 30 लोग सबसे अच्छा रहता है। चार हफ़्ते का फ़ॉलो-अप सपोर्ट शामिल है।\"}]]}],[\"$\",\"details\",\"Languages\",{\"children\":[[\"$\",\"summary\",null,{\"children\":\"भाषाएँ\"}],[\"$\",\"p\",null,{\"children\":\"हिंदी, English या मराठी, जो आपकी टीम को सहज लगे।\"}]]}],[\"$\",\"details\",\"Location\",{\"children\":[[\"$\",\"summary\",null,{\"children\":\"जगह\"}],[\"$\",\"p\",null,{\"children\":\"आपके ऑफ़िस में, भारत में या विदेश में, या ऑनलाइन। पुणे के बाहर यात्रा और ठहरने का खर्च क्लाइंट उठाते हैं।\"}]]}],[\"$\",\"details\",\"Pricing\",{\"children\":[[\"$\",\"summary\",null,{\"children\":\"खर्च\"}],[\"$\",\"p\",null,{\"children\":\"कोटेशन के अनुसार: फ़ॉर्मैट, ग्रुप साइज़ और वर्कफ़्लो के काम पर निर्भर। बताइए आपको क्या चाहिए।\"}]]}]]]}],[\"$\",\"a\",null,{\"className\":\"more\",\"href\":\"/hi/workshop\",\"children\":\"हर वर्कशॉप कैसे चलती है →\"}]]}]\n")</script><script>self.__VINEXT_RSC_CHUNKS__=self.__VINEXT_RSC_CHUNKS__||[];self.__VINEXT_RSC_CHUNKS__.push("10:[\"$\",\"section\",null,{\"className\":\"wrap section section-tight\",\"aria-labelledby\":\"other-title\",\"children\":[[\"$\",\"div\",null,{\"className\":\"head\",\"children\":[[\"$\",\"span\",null,{\"className\":\"label\",\"children\":\"दूसरी ट्रेनिंग\"}],[\"$\",\"h2\",null,{\"id\":\"other-title\",\"children\":\"दूसरे विषय\"}],\"$undefined\"]}],[\"$\",\"ul\",null,{\"className\":\"service-links\",\"children\":[[\"$\",\"li\",\"copilot\",{\"children\":[\"$\",\"a\",null,{\"href\":\"/hi/training/copilot\",\"children\":\"Microsoft Copilot ट्रेनिंग\"}]}],[\"$\",\"li\",\"finance\",{\"children\":[\"$\",\"a\",null,{\"href\":\"/hi/training/finance\",\"children\":\"फ़ाइनेंस और M\u0026A टीमों के लिए AI\"}]}],[\"$\",\"li\",\"manufacturing\",{\"children\":[\"$\",\"a\",null,{\"href\":\"/hi/training/manufacturing\",\"children\":\"मैन्युफ़ैक्चरिंग कंपनियों के लिए AI\"}]}],[\"$\",\"li\",\"leadership\",{\"children\":[\"$\",\"a\",null,{\"href\":\"/hi/training/leadership\",\"children\":\"लीडरशिप टीमों के लिए AI\"}]}]]}]]}]\n")</script><script>self.__VINEXT_RSC_CHUNKS__=self.__VINEXT_RSC_CHUNKS__||[];self.__VINEXT_RSC_CHUNKS__.push("11:[\"$\",\"div\",null,{\"className\":\"wrap\",\"children\":[[\"$\",\"p\",null,{\"className\":\"label logos-label\",\"children\":\"जिन टीमों के साथ मैंने काम किया है\"}],[\"$\",\"ul\",null,{\"className\":\"logos\",\"children\":[[\"$\",\"li\",\"VULKAN Technologies\",{\"children\":[\"$\",\"img\",null,{\"className\":\"$undefined\",\"src\":\"/logos/vulkan.png\",\"alt\":\"VULKAN Technologies\",\"width\":444,\"height\":88}]}],[\"$\",\"li\",\"Globalscope Partners\",{\"children\":[\"$\",\"img\",null,{\"className\":\"$undefined\",\"src\":\"/logos/globalscope.png\",\"alt\":\"Globalscope Partners\",\"width\":843,\"height\":184}]}],[\"$\",\"li\",\"Pranitya Wealth Advisors\",{\"children\":[\"$\",\"img\",null,{\"className\":\"tall\",\"src\":\"/logos/pranitya.png\",\"alt\":\"Pranitya Wealth Advisors\",\"width\":202,\"height\":170}]}],[\"$\",\"li\",\"RCS Advisors\",{\"children\":[\"$\",\"img\",null,{\"className\":\"$undefined\",\"src\":\"/logos/rcs-cropped.jpg\",\"alt\":\"RCS Advisors\",\"width\":220,\"height\":62}]}],[\"$\",\"li\",\"Chitale Group\",{\"children\":[\"$\",\"img\",null,{\"className\":\"tall\",\"src\":\"/logos/chitale.jpg\",\"alt\":\"Chitale Group\",\"width\":484,\"height\":238}]}],[\"$\",\"li\",\"ELCON Cable Trays\",{\"children\":[\"$\",\"img\",null,{\"className\":\"tall\",\"src\":\"/logos/elcon.png\",\"alt\":\"ELCON Cable Trays\",\"width\":201,\"height\":94}]}]]}]]}]\n12:[\"$\",\"div\",null,{\"style\":{\"height\":\"clamp(3.5rem, 7vw, 5.5rem)\"}}]\n13:[\"$\",\"section\",null,{\"className\":\"wrap section section-tight\",\"id\":\"contact\",\"aria-labelledby\":\"contact-title\",\"children\":[\"$\",\"div\",null,{\"className\":\"panel contact\",\"children\":[[\"$\",\"svg\",null,{\"className\":\"art\",\"aria-hidden\":\"true\",\"focusable\":\"false\",\"children\":[\"$\",\"use\",null,{\"href\":\"#ghats\",\"width\":\"100%\",\"height\":\"100%\"}]}],[\"$\",\"h2\",null,{\"id\":\"contact-title\",\"children\":\"अपनी टीम के बारे में बताइए।\"}],[\"$\",\"p\",null,{\"className\":\"lead\",\"children\":\"कौन शामिल होगा और वे क्या काम करते हैं। एक लाइन काफ़ी है।\"}],[\"$\",\"$L16\",null,{\"id\":\"contact\",\"lang\":\"hi\"}],[\"$\",\"p\",null,{\"className\":\"alt\",\"children\":[\"या\",\" \",[\"$\",\"a\",null,{\"href\":\"https://calendly.com/ai-yvlahoti/30min\",\"target\":\"_blank\",\"rel\":\"noreferrer\",\"children\":\"मुफ़्त 30 मिनट की कॉल बुक करें\"}],\" ·\",\" \",[\"$\",\"a\",null,{\"href\":\"mailto:yash@aiwithyash.com\",\"children\":\"yash@aiwithyash.com\"}]]}]]}]}]\n")</script><script>self.__VINEXT_RSC_CHUNKS__=self.__VINEXT_RSC_CHUNKS__||[];self.__VINEXT_RSC_CHUNKS__.push("17:T75e,{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"name\":\"ChatGPT और Claude ट्रेनिंग\",\"description\":\"बिज़नेस टीमों के लिए ChatGPT, Claude और Perplexity की हैंड्स-ऑन ट्रेनिंग: कौन-सा टूल किस काम के लिए, कौन-सा डेटा सुरक्षित है, और जवाब कैसे जाँचें। हिंदी, English या मराठी में।\",\"url\":\"https://aiwithyash.com/hi/training/chatgpt-claude\",\"inLanguage\":\"hi\",\"provider\":{\"@id\":\"https://aiwithyash.com/#business\"},\"areaServed\":[{\"@type\":\"Country\",\"name\":\"India\"},\"Worldwide\"],\"availableLanguage\":[\"en\",\"hi\",\"mr\"]},{\"@type\":\"FAQPage\",\"inLanguage\":\"hi\",\"url\":\"https://aiwithyash.com/hi/training/chatgpt-claude\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"फ़्री या पेड अकाउंट?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"शुरुआत फ़्री प्लान से हो सकती है। ज़्यादा इस्तेमाल और कंपनी के नियंत्रण के लिए पेड प्लान मदद करते हैं, और हम देखते हैं कि वे कब फ़ायदेमंद हैं।\"}},{\"@type\":\"Question\",\"name\":\"क्या हमारी कंपनी का डेटा सुरक्षित है?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"हर सेशन में बताया जाता है कि क्या कभी पेस्ट नहीं करना है, और कौन-सी सेटिंग्स कंपनी का डेटा निजी रखती हैं। आपकी कंपनी के नियम सबसे पहले।\"}}]}]}14:[\"$\",\"script\",null,{\"type\":\"application/ld+json\",\"dangerouslySetInnerHTML\":{\"__html\":\"$17\"}}]\n15:[\"$\",\"div\",null,{\"className\":\"wrap\",\"children\":[\"$\",\"footer\",null,{\"className\":\"site-footer\",\"children\":[[\"$\",\"span\",null,{\"children\":\"© 2026 यश लाहोटी · पुणे से। कहीं भी आकर, या ऑनलाइन।\"}],[\"$\",\"ul\",null,{\"children\":[[\"$\",\"li\",null,{\"children\":[\"$\",\"a\",null,{\"href\":\"mailto:yash@aiwithyash.com\",\"children\":\"yash@aiwithyash.com\"}]}],[\"$\",\"li\",null,{\"children\":[\"$\",\"a\",null,{\"href\":\"https://in.linkedin.com/in/yvlahoti\",\"target\":\"_blank\",\"rel\":\"noreferrer\",\"children\":\"LinkedIn\"}]}],[\"$\",\"li\",null,{\"children\":[\"$\",\"a\",null,{\"href\":\"https://x.com/YvLahoti\",\"target\":\"_blank\",\"rel\":\"noreferrer\",\"children\":\"X (Twitter)\"}]}]]}]]}]}]\n")</script><script>self.__VINEXT_RSC_DONE__=true</script>

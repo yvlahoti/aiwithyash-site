@@ -1,0 +1,23 @@
+# AI With Yash
+
+> Yash Lahoti is an AI trainer and workflow consultant based in Pune, India. He runs hands-on AI workshops for business teams and builds AI workflows for repeat work such as research, reporting and presentations. Sessions run in English, Hindi or Marathi, in person anywhere or online.
+
+## Services
+
+- [AI workshops for business teams](https://aiwithyash.com/workshop): a three-hour, hands-on workshop built on the team's own work. Around 30 people works best. Four weeks of follow-up support included. Pricing by quote. Travel and stay outside Pune are covered by the client.
+- [AI workflow consulting](https://aiwithyash.com/work): turning one repeat task into a reliable workflow, for example a scheduled daily M&A brief with source links.
+- [Hindi workshop page](https://aiwithyash.com/hi) and [Marathi workshop page](https://aiwithyash.com/mr).
+
+## Proof
+
+- [Results](https://aiwithyash.com/results): VULKAN Technologies leadership workshop, June 2026, rated 4.74/5 by 19 respondents; 19 of 19 would recommend it; 18 of 19 asked for advanced training. A Microsoft Copilot session followed in July 2026.
+- Clients include VULKAN Technologies, Globalscope Partners, Pranitya Wealth Advisors, RCS Advisors, Chitale Group and ELCON Cable Trays.
+
+## Articles
+
+- [Insights](https://aiwithyash.com/insights/): weekly practical articles on using AI at work.
+
+## Contact
+
+- Email: yash@aiwithyash.com
+- Free 30-minute intro call: https://calendly.com/ai-yvlahoti/30min
